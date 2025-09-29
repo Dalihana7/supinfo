@@ -1,0 +1,307 @@
+@import url('https://fonts.googleapis.com/css2?family=Asimovian&family=Dancing+Script:wght@400..700&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+/* responsive */
+
+/* --- Mobile (max-width: 767px) --- */
+@media (max-width: 767px) {
+
+    /* barre de naviagtion */
+    header {
+        flex-direction: column;
+        gap: 15px;
+        min-height: auto;
+    }
+    header nav {
+        gap: 10px;
+        font-size: 14px;
+    }
+    header  nav a{
+        gap: 10px;
+        font-size: 14px;
+    }
+    
+    .tete1 {
+        flex-wrap: wrap;
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .tete {
+        font-size: 16px;
+        letter-spacing: 1px;
+    }
+
+    .image,
+    .image2 {
+        width: 25%;
+        display: flex;
+        justify-content: center;
+        margin: 5px 0;
+        flex: 0 0 auto;
+    }
+
+    .image img,
+    .image2 img {
+        width: 50px;
+        height: auto;
+    }
+
+    /* titre et slogan */
+    .titre {
+        font-size: 32px;
+        text-align: center;
+    }
+
+    .slogan {
+        font-size: 18px;
+        text-align: center;
+        padding: 0 10px;
+    }
+
+    /* texte accueil */
+    .texteaccueil {
+        font-size: 16px;
+        padding: 0 15px;
+    }
+}
+
+/* --- Tablette --- */
+
+@media (min-width: 768px) {
+    .texte1 {
+        font-size: 18px;
+        height: 400px;
+    }
+
+    .texte2,
+    .texte3 {
+        flex-direction: row;
+        font-size: 18px;
+    }
+
+    .matsak {
+        width: 300px;
+    }
+
+    .logo {
+        width: 180px;
+    }
+}
+
+/* --- Desktop --- */
+
+@media (min-width: 1024px) {
+    .texte1 {
+        font-size: 20px;
+        height: 500px;
+    }
+
+    .texte2,
+    .texte3 {
+        font-size: 20px;
+    }
+
+    .matsak {
+        width: 300px;
+    }
+
+    .logo {
+        width: 200px;
+    }
+}
+
+/*-------------------*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* pour calculer les tailles et facile à gerer*/
+}
+
+body {
+    height: 100%;
+    background-image: url(background.png);
+    background-size: cover;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+/* barre de navigation*/
+
+.image {
+    /* logo principale avec retour à l'accueil*/
+    display: flex;
+    align-items: center;
+    justify-items: center;
+    justify-content: center;
+    width: 10%;
+    margin-right: auto;
+}
+
+.navigation {
+    /* barre navigation et décoration au dessus*/
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    width: 100%;
+    height: 77px;
+    background: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    align-items: center;
+    z-index: 1000;
+    /* pour que la barre passe au dessus de tout*/
+    padding: 0 10px;
+}
+
+
+.navigation a {
+    text-decoration: overline;
+    color: #F8C8DC;
+    font-weight: bold;
+}
+
+.tete1 {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 100%;
+    padding: 30px;
+    margin: 10px;
+}
+
+.tete:hover {
+    color: rgb(0, 0, 0);
+    transform: scale(1.1);
+}
+
+.tete {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #F8C8DC;
+    font-size: 20px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.image2 {
+    /*logo panier*/
+    display: flex;
+    align-items: center;
+    justify-items: center;
+    justify-content: center;
+    width: 10%;
+    margin-left: auto;
+}
+
+
+/* Partie texte et photo du haut */
+
+.texte1 {
+    height: auto;
+    display: flex;
+    color: #ffffff;
+    background:
+        linear-gradient(to bottom, rgba(0, 0, 0, 0.5)),
+        url(fleursakura.png);
+    margin-top: 80px;
+    width: 100%;
+    height: 850px;
+    position: relative;
+    background-size: cover;
+    text-shadow: 1px 2px 3px #ffffff;
+    font-family: cursive;
+    font-size: 20px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    letter-spacing: 2px;
+    padding: 20px;
+}
+
+
+/* partie a propos texte + photo matcha*/
+
+.texte2 {
+    flex-direction: column;
+    margin-bottom: 50px;
+    display: flex;
+    gap: 30px;
+    line-height: 1.6;
+    font-size: 20px;
+    padding: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    letter-spacing: 1px;
+}
+
+.matsak {
+    display: flex;
+    align-items: center;
+    width: 300px;
+    max-width: 300px;
+    margin: 0 auto 20px auto;
+    flex-shrink: 0;
+    box-shadow: 2px 3px 5px rgba(0, 0, 0, 0.336);
+}
+
+.texte3 {
+    display: flex;
+    margin-left: 10px;
+    margin-right: 10px;
+    display: flex;
+    text-align: justify;
+    line-height: 2;
+    font-size: 15px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: left;
+    align-items: center;
+    justify-content: space-around;
+    gap: 10px;
+}
+
+/* partie texte + logo */
+
+.environnement {
+    margin: 40px;
+    padding: 20px;
+    border: 2px solid #0000006b;
+    box-shadow: 2px 5px 5px rgb(0, 0, 0);
+    background-color: #f8c8dc8f;
+    justify-content: center;
+}
+
+.logo1 {
+    margin: 15px auto 0, auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-around;
+    transition: transform 0.3s;
+}
+
+.logo:hover {
+    transform: scale(1.5);
+}
+
+.logo {
+    width: 200px;
+    flex-shrink: 0;
+}
+
+.textelogo {
+    flex: 1;
+    text-align: center;
+    line-height: 2.5;
+    font-size: 15px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: auto;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}

@@ -1,0 +1,575 @@
+@import url('https://fonts.googleapis.com/css2?family=Asimovian&family=Dancing+Script:wght@400..700&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+/* Responsive pour tout */
+
+/* --- Mobile (max-width: 767px) --- */
+@media (max-width: 767px) {
+
+    /* barre de naviagtion */
+    header {
+        flex-direction: column;
+        gap: 15px;
+        min-height: auto;
+    }
+    header nav {
+        gap: 10px;
+        font-size: 14px;
+    }
+    header  nav a{
+        gap: 10px;
+        font-size: 14px;
+    }
+    
+    .tete1 {
+        flex-wrap: wrap;
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .tete {
+        font-size: 16px;
+        letter-spacing: 1px;
+    }
+
+    .image,
+    .image2 {
+        width: 25%;
+        display: flex;
+        justify-content: center;
+        margin: 5px 0;
+        flex: 0 0 auto;
+    }
+
+    .image img,
+    .image2 img {
+        width: 50px;
+        height: auto;
+    }
+
+    /* titre et slogan */
+    .titre {
+        font-size: 60px;
+        text-align: center;
+    }
+
+    .slogan {
+        font-size: 18px;
+        text-align: center;
+        padding: 0 10px;
+    }
+
+    /* texte accueil */
+    .texteaccueil {
+        font-size: 16px;
+        padding: 0 15px;
+    }
+}
+
+/* --- Tablette (min-width: 768px) --- */
+
+@media (min-width: 768px) {
+
+    /* barre de navigation */
+    .tete1 {
+        flex-direction: row;
+        justify-content: center;
+        padding: 10px;
+        gap: 20px;
+    }
+
+    .image,
+    .image2 {
+        width: 12%;
+    }
+
+    /* Titres et slogan */
+    .titre {
+        font-size: 120px;
+    }
+
+    .slogan {
+        font-size: 28px;
+    }
+
+    /*  texte accueil */
+    .texteaccueil {
+        font-size: 22px;
+        padding: 0 20px;
+    }
+
+    /* Catégories */
+    .categories {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 25px;
+    }
+
+    .cat {
+        max-width: 220px;
+    }
+
+    /* Best-sellers */
+    .bestseller1 {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .star {
+        width: 300px;
+    }
+
+    .best1 {
+        width: 220px;
+    }
+}
+
+/* --- Desktop (min-width: 1024px) --- */
+
+@media (min-width: 1024px) {
+
+    /* barre de navigation */
+    .tete1 {
+        justify-content: space-around;
+        padding: 30px;
+    }
+
+    .image,
+    .image2 {
+        width: 10%;
+    }
+
+    /* Titres et slogan */
+    .titre {
+        font-size: 170px;
+    }
+
+    .slogan {
+        font-size: 40px;
+    }
+
+    /* texte accueil */
+    .texteaccueil {
+        font-size: 25px;
+        padding: 0 40px;
+    }
+
+    /* Catégories */
+    .categories {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 30px;
+        max-width: 1200px;
+    }
+
+    .cat {
+        max-width: 220px;
+    }
+
+    /* Best-sellers */
+    .bestseller1 {
+        flex-wrap: nowrap;
+        justify-content: center;
+    }
+
+    .star {
+        width: 360px;
+    }
+
+    .best1 {
+        width: 260px;
+    }
+}
+
+/* --- Parallax pour mobile et tablette --- */
+
+@media (max-width: 1024px) {
+
+    .parallax1,
+    .parallax2 {
+        background-attachment: scroll;
+        /* scroll car fixed ne fonctionne pas sur mobile/tablette */
+    }
+
+}
+
+/* site */
+
+html {
+    /* scroll pour que le rituel soit smooth */
+    scroll-behavior: smooth;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* pour calculer les tailles et facile à gerer*/
+}
+
+body {
+    height: 100%;
+    background-image: url(background.png);
+    background-size: cover;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+
+/*-------------------------------------------------*/
+
+/* barre nav + logo + section */
+
+.image {
+    /* logo principale avec retour à l'accueil*/
+    display: flex;
+    align-items: center;
+    justify-items: center;
+    justify-content: center;
+    width: 10%;
+    margin-right: auto;
+}
+
+.navigation {
+    /* barre navigation et décoration au dessus*/
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    width: 100%;
+    height: 77px;
+    background: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    align-items: center;
+    z-index: 1000;
+    /* pour que la barre passe au dessus de tout*/
+    padding: 0 10px;
+}
+
+
+.navigation a {
+    text-decoration: overline;
+    color: #F8C8DC;
+    font-weight: bold;
+}
+
+.tete1 {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 100%;
+    padding: 30px;
+    margin: 10px;
+}
+
+.tete:hover {
+    color: rgb(0, 0, 0);
+    transform: scale(1.1);
+}
+
+.tete {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #F8C8DC;
+    font-size: 20px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.image2 {
+    /*logo panier*/
+    display: flex;
+    align-items: center;
+    justify-items: center;
+    justify-content: center;
+    width: 10%;
+    margin-left: auto;
+}
+
+
+/* marge pour le scrolling + appel id de rituel */
+
+#rituel4 {
+    scroll-margin-top: 100px;
+}
+
+/* décoration texte du h2 correspondant au ID rituel*/
+
+h2 {
+    font-size: 30px;
+    text-align: center;
+    color: #F8C8DC;
+    margin: 50px 0 30px;
+    position: relative;
+    text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.86);
+    font-family: 'asimovian';
+}
+
+h2::after {
+    content: "";
+    display: block;
+    width: 150px;
+    height: 3px;
+    background: #F8C8DC;
+    margin: 10px auto 0;
+    border-radius: 2px;
+}
+
+
+
+/* parallax + photos + titre et phrase */
+
+.parallax1 {
+    background-image: url(Sakura1.jpg);
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    height: 75vh;
+}
+
+
+.transparent {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.titre {
+    font-size: 170px;
+    color: #F8C8DC;
+    font-family: 'dancing script';
+    text-shadow: 1px 2px 10px #0000006e;
+    margin-bottom: 20px;
+}
+
+.slogan {
+    font-size: 40px;
+    color: #000;
+    font-family: 'asimovian';
+}
+
+.parallax2 {
+    background-image: url(Sakura1.jpg);
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    height: 80vh;
+}
+
+/* texte accueil */
+
+.texteaccueil {
+    text-align: center;
+    font-size: 25px;
+    line-height: 1.5;
+    letter-spacing: 2px;
+    align-items: center;
+    margin: 20px auto 50px auto;
+    padding: 0 auto;
+    font-family: 'asimovian';
+}
+
+strong {
+    background-color: #F8C8DC;
+}
+
+/* produits + photos*/
+
+.categories {
+    margin: 0 auto 150px auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+    justify-items: center;
+    width: 100%;
+    max-width: 1200px;
+    padding: 40px 20px;
+}
+
+.cat {
+    width: 100%;
+    max-width: 220px;
+    background: #ffffff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.225);
+    text-align: center;
+    border: solid 1px rgb(0, 0, 0);
+}
+
+.cat:hover {
+    border: solid 1px #F8C8DC;
+}
+
+.cat img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.cat h3 {
+    margin: 10px 0;
+    font-size: 20px;
+    font-family: cursive;
+}
+
+.button {
+    display: inline-block;
+    text-decoration: none;
+    padding: 8px 14px;
+    color: #000;
+    margin-top: 8px;
+    transition: transform 0.3s;
+}
+
+.button:hover {
+    transform: scale(1.3);
+}
+
+
+/* Les best seller et produit star la boite */
+
+
+.bestseller {
+    margin: 10px auto;
+    padding: 20px;
+    text-align: center;
+    width: 100%;
+    background: linear-gradient(180deg, #f8c8dc55, rgba(255, 255, 255, 0.508));
+    border-top: 2px solid #F8C8DC;
+}
+
+.titre2 {
+    font-family: cursive;
+    font-size: 46px;
+    margin-bottom: 26px;
+    color: #000000;
+    text-shadow: 0 6px 12px rgba(0, 0, 0, 0.18);
+}
+
+
+.bestseller1 {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    align-items: center;
+    justify-content: center;
+    padding: 28px;
+}
+
+.best1 {
+    /* boite des best seller gauche et droite */
+    border-radius: 16px;
+    padding: 20px;
+    width: 260px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transform: translateY(-18px);
+    transition: transform .28s ease, box-shadow .28s ease;
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.06);
+    background-color: rgba(255, 255, 255, 0.508);
+}
+
+.best1:hover {
+    transform: translateY(-8px);
+}
+
+.best1 img {
+    max-width: 170px;
+    height: auto;
+    object-fit: contain;
+    margin-bottom: 14px;
+}
+
+h3 {
+    margin: 8px 0 6px;
+    font-weight: 700;
+    font-size: 18px;
+    color: #2b2326;
+    font-family: 'lobster two';
+}
+
+.price {
+    font-size: 20px;
+    font-weight: 700;
+    margin: 6px 0 14px;
+    color: #222;
+    text-shadow: 0 4px 10px rgba(243, 194, 212, 0.45);
+}
+
+.bouton {
+    background: linear-gradient(180deg, #ffb3d1, white);
+    border: none;
+    color: #ffffff;
+    padding: 10px 16px;
+    border-radius: 14px;
+    cursor: pointer;
+    font-weight: 700;
+    box-shadow: 0 6px 12px rgba(246, 188, 208, 0.391);
+}
+
+.star {
+    /* Le produit star celui du milieu */
+    width: 360px;
+    padding: 26px;
+    position: relative;
+    transform: translateY(-18px);
+    z-index: 2;
+    align-items: center;
+    border-radius: 16px;
+    transition: transform .28s ease, box-shadow .28s ease;
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.06);
+    background-color: rgba(255, 255, 255, 0.508);
+}
+
+.star:hover {
+    transform: translateY(-8px);
+}
+
+.star .badge {
+    position: absolute;
+    top: -18px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: linear-gradient(90deg, #ffd86f, #ffb3d1);
+    color: #fff;
+    padding: 8px 18px;
+    border-radius: 30px;
+    font-weight: 700;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.18);
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    font-size: 15px;
+}
+
+.star img {
+    max-width: 260px;
+    margin-bottom: 12px;
+}
+
+.star p {
+    margin: 10px 0 14px;
+    font-size: 15px;
+    line-height: 1.3;
+}
+
+.phrase {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    height: 4px;
+    width: 70px;
+    background: linear-gradient(90deg, white, #fc89b3, white);
+    border-radius: 2px;
+    margin: 10px auto 18px;
+}
+
+/* bas de page - le copyright */
+
+footer {
+    margin: auto;
+    justify-items: flex-start;
+    margin-top: 50px;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 12px;
+    width: 100%;
+    position: relative;
+}

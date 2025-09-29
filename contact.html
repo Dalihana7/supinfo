@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DaHana - Contact</title>
+    <link rel="stylesheet" href="Dahana.css">
+    <link rel="stylesheet" href="contact.css">
+</head>
+
+<body>
+    <!-- Barre de navigation -->
+    <header>
+        <nav class="navigation">
+            <div class="image">
+                <a href="DaHana.html"><img src="3.png" alt="Logo DaHana" width="80"></a>
+            </div>
+            <div class="tete1">
+                <a href="apropos.html" class="tete">A propos</a>
+                <a href="rituel.html" class="tete">Les Rituels</a>
+                <a href="contact.html" class="tete">Contact</a>
+            </div>
+            <div class="image2">
+                <a href="panier.html"><img src="logopanier.png" alt="Panier" width="90"></a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Formulaire de contact -->
+    <main>
+        <section class="contact">
+            <h1 class="titre2">Contactez-nous</h1>
+            <form action="https://api.web3forms.com/submit" method="POST">
+                <input type="hidden" name="access_key" value="c5250dcc-e97b-455b-98de-4504d5151fb0">
+
+                <label for="nom">Nom :</label>
+                <input type="text" name="nom" id="nom" required />
+
+                <label for="prenom">Prénom :</label>
+                <input type="text" name="prenom" id="prenom" required />
+
+                <label for="email">Email :</label>
+                <input type="email" name="email" id="email" required />
+
+                <label for="sujet">Sujet :</label>
+                <input type="text" id="sujet" name="sujet" required>
+
+                <label for="message">Message :</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+
+                <button type="submit">Envoyer</button>
+            </form>
+        </section>
+    </main>
+</body>
+
+</html>
